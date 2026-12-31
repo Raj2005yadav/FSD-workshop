@@ -102,3 +102,4 @@ mongosh --file "EXPERIMENTS/EXPERIMENT-8/exp8.js"
    npm run dev:server
    npm run dev:client
    ```
+# FSD-workshop

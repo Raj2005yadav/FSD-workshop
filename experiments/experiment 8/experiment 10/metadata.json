@@ -1,0 +1,6 @@
+{
+  "name": "BracketBuzz",
+  "description": "Live Tournament Brackets & Prediction League for College Sports and Esports (Phase 1 Frontend Demo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #243b53;
+  --color-navy-hover: #1c2f43;
+  --color-navy-dark: #18293a;
+  --color-navy-soft: #edf2f7;
+  --color-slate-brand: #486581;
+  --color-slate-soft: #f0f4f8;
+  --color-accent-green: #3b8068;
+  --color-accent-green-dark: #295e4b;
+  --color-accent-green-soft: #edf5f2;
+  --color-surface: #ffffff;
+  --color-canvas: #f7f9fc;
+  --color-line: #e2e8f0;
+  --color-line-subtle: #edf2f7;
+  --color-input-border: #cbd5e1;
+  --color-ink: #24313d;
+  --color-ink-muted: #667085;
+  --color-ink-subtle: #7b8794;
+
+  --font-display: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #f7f9fc;
+  color: #24313d;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+.font-display {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle horizontal scrollbar for tournament brackets and wide tables */
+.bracket-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.bracket-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.bracket-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.bracket-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
